@@ -1,0 +1,5 @@
+# Config lokal Claude Code
+/.claude/
+
+# Backup arsip project PHP native lama
+/php_native_backup.tar.gz
