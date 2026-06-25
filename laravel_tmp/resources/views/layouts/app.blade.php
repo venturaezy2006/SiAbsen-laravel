@@ -21,6 +21,7 @@
                     ['Dashboard', route('dashboard'), 'dashboard', ['admin', 'guru']],
                     ['Siswa', route('siswa.index'), 'siswa.*', ['admin']],
                     ['Kelas', route('kelas.index'), 'kelas.*', ['admin']],
+                    ['Guru', route('guru.index'), 'guru.*', ['admin']],
                     ['Mata Pelajaran', route('mata-pelajaran.index'), 'mata-pelajaran.*', ['admin', 'guru']],
                     ['Absensi', route('absensi.index'), 'absensi.*', ['admin', 'guru']],
                     ['SPP', route('spp.index'), 'spp.*', ['admin']],

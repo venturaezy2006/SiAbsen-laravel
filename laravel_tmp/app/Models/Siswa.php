@@ -22,6 +22,7 @@ class Siswa extends Model
         'no_hp',
         'alamat',
         'tanggal_lahir',
+        'foto',
     ];
 
     protected $casts = [

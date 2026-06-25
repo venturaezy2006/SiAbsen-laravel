@@ -22,8 +22,17 @@
         <div class="mb-4 rounded-lg bg-emerald-500/15 px-4 py-3 text-sm text-emerald-300">{{ session('status') }}</div>
     @endif
     <section class="rounded-xl border border-slate-800 bg-slate-900 p-6">
-        <h1 class="text-2xl font-extrabold text-white">{{ $siswa->nama_lengkap }}</h1>
-        <p class="mt-1 text-sm text-slate-400">NIS {{ $siswa->nis }} - {{ $siswa->kelas?->nama_kelas }} - Wali {{ $siswa->kelas?->wali_kelas }}</p>
+        <div class="flex items-center gap-4">
+            @if ($siswa->foto)
+                <img src="{{ asset('storage/' . $siswa->foto) }}" alt="Foto {{ $siswa->nama_lengkap }}" class="h-16 w-16 rounded-full object-cover ring-2 ring-slate-700">
+            @else
+                <div class="flex h-16 w-16 items-center justify-center rounded-full bg-slate-800 text-sm text-slate-500 ring-2 ring-slate-700">N/A</div>
+            @endif
+            <div>
+                <h1 class="text-2xl font-extrabold text-white">{{ $siswa->nama_lengkap }}</h1>
+                <p class="mt-1 text-sm text-slate-400">NIS {{ $siswa->nis }} - {{ $siswa->kelas?->nama_kelas }} - Wali {{ $siswa->kelas?->wali_kelas }}</p>
+            </div>
+        </div>
         <div class="mt-4 rounded-lg bg-white p-4 text-slate-950 inline-block">
             <div id="qr"></div>
             <div class="mt-2 text-center text-xs font-bold">{{ $siswa->nis }}</div>

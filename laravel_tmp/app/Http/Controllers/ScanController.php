@@ -79,6 +79,7 @@ class ScanController extends Controller
             'nama' => $siswa->nama_lengkap,
             'nis' => $siswa->nis,
             'kelas' => $siswa->kelas?->nama_kelas,
+            'foto' => $siswa->foto ? asset('storage/' . $siswa->foto) : null,
             'mapel' => $mapel->nama_mapel,
             'status' => $status,
             'jam' => $now->format('H:i'),

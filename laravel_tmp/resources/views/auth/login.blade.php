@@ -15,9 +15,9 @@
         </div>
         <div>
             <h1 class="text-5xl font-extrabold leading-tight">Absensi QR dan SPP dalam satu sistem.</h1>
-            <p class="mt-5 max-w-lg text-slate-400">Kelola siswa, kelas, scan kehadiran, laporan, dan tagihan bulanan dari dashboard Laravel.</p>
+            <p class="mt-5 max-w-lg text-slate-400">Kelola siswa, kelas, scan kehadiran, laporan, dan tagihan bulanan dari dashboard</p>
         </div>
-        <div class="text-xs text-slate-500">Laravel + MySQL</div>
+        <div class="text-xs text-slate-500">Selamat Datang</div>
     </section>
     <section class="flex items-center justify-center p-6">
         <div class="w-full max-w-md rounded-xl bg-white p-7 shadow-sm border border-slate-200">
@@ -37,10 +37,10 @@
 
             <form id="staff" class="portal mt-5 space-y-4" method="POST" action="{{ route('login.staff') }}">
                 @csrf
-                <input name="email" type="email" value="{{ old('email') }}" placeholder="admin@siabsen.sch.id" class="w-full rounded-lg border border-slate-300 px-3 py-2" required>
+                <input name="email" type="email" value="{{ old('email') }}" placeholder="Username" class="w-full rounded-lg border border-slate-300 px-3 py-2" required>
                 <input name="password" type="password" placeholder="Password" class="w-full rounded-lg border border-slate-300 px-3 py-2" required>
-                <button class="w-full rounded-lg bg-blue-600 px-4 py-2.5 font-bold text-white">Masuk Staff</button>
-                <p class="text-xs text-slate-400">Demo: admin@siabsen.sch.id / admin123</p>
+                <button class="w-full rounded-lg bg-blue-600 px-4 py-2.5 font-bold text-white">Masuk</button>
+                
             </form>
 
             <form id="student" class="portal mt-5 hidden space-y-4" method="POST" action="{{ route('login.siswa') }}">
@@ -48,7 +48,7 @@
                 <input name="nis" type="text" value="{{ old('nis') }}" placeholder="NIS, contoh 2024001" class="w-full rounded-lg border border-slate-300 px-3 py-2" required>
                 <input name="tanggal_lahir" type="date" class="w-full rounded-lg border border-slate-300 px-3 py-2" required>
                 <button class="w-full rounded-lg bg-indigo-600 px-4 py-2.5 font-bold text-white">Masuk Siswa</button>
-                <p class="text-xs text-slate-400">Demo: 2024001 / 2008-04-15</p>
+        
             </form>
         </div>
     </section>

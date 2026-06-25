@@ -3,6 +3,7 @@
 use App\Http\Controllers\AbsensiController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\GuruController;
 use App\Http\Controllers\KelasController;
 use App\Http\Controllers\MataPelajaranController;
 use App\Http\Controllers\ScanController;
@@ -29,6 +30,7 @@ Route::middleware('auth')->group(function () {
 
     // Khusus admin
     Route::middleware('role:admin')->group(function () {
+        Route::resource('guru', GuruController::class)->only(['index', 'store', 'update', 'destroy'])->parameters(['guru' => 'guru']);
         Route::resource('kelas', KelasController::class)->except(['create', 'edit', 'show']);
         Route::resource('siswa', SiswaController::class)->except(['create', 'edit', 'show']);
         Route::get('/siswa/{siswa}/qrcode', [SiswaController::class, 'qrcode'])->name('siswa.qrcode');
